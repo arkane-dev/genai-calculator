@@ -1,16 +1,16 @@
 <script lang="ts">
-	import ComputeDie from '$lib/components/ComputeDie.svelte';
-	import CostPanel from '$lib/components/CostPanel.svelte';
-	import EnergyPanel from '$lib/components/EnergyPanel.svelte';
-	import LoadPanel from '$lib/components/LoadPanel.svelte';
-	import HowTo from '$lib/components/HowTo.svelte';
-	import MemoryStack from '$lib/components/MemoryStack.svelte';
-	import Segmented from '$lib/components/Segmented.svelte';
-	import Slider from '$lib/components/Slider.svelte';
-	import Toggle from '$lib/components/Toggle.svelte';
-	import StatCard from '$lib/components/StatCard.svelte';
-	import Topology from '$lib/components/Topology.svelte';
-	import { computeProfile, fmtMs, fmtTps } from '$lib/profiler/calc';
+	import ComputeDie from '#lib/components/ComputeDie.svelte';
+	import CostPanel from '#lib/components/CostPanel.svelte';
+	import EnergyPanel from '#lib/components/EnergyPanel.svelte';
+	import LoadPanel from '#lib/components/LoadPanel.svelte';
+	import HowTo from '#lib/components/HowTo.svelte';
+	import MemoryStack from '#lib/components/MemoryStack.svelte';
+	import Segmented from '#lib/components/Segmented.svelte';
+	import Slider from '#lib/components/Slider.svelte';
+	import Toggle from '#lib/components/Toggle.svelte';
+	import StatCard from '#lib/components/StatCard.svelte';
+	import Topology from '#lib/components/Topology.svelte';
+	import { computeProfile, fmtMs, fmtTps } from '#lib/profiler/calc.js';
 	import {
 		COLORS,
 		defaultFabricFor,
@@ -22,20 +22,20 @@
 		MODELS_BY_ID,
 		weightFormatOptions,
 		WEIGHT_FORMATS_BY_ID
-	} from '$lib/profiler/data';
-	import { parseModelUpload } from '$lib/profiler/upload';
-	import type { ModelSpec } from '$lib/profiler/types';
-	import { sizeDisaggregated, solveWorkload } from '$lib/sizing/solve';
+	} from '#lib/profiler/data.js';
+	import { parseModelUpload } from '#lib/profiler/upload.js';
+	import type { ModelSpec } from '#lib/profiler/types.js';
+	import { sizeDisaggregated, solveWorkload } from '#lib/sizing/solve.js';
 	import { resolve } from '$app/paths';
-	import type { WorkloadSpec } from '$lib/sizing/types';
-	import InfoTip from '$lib/components/InfoTip.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import ExportButton from '$lib/components/ExportButton.svelte';
-	import type { SizingReport } from '$lib/report/markdown';
-	import { applyShared, readSharedState } from '$lib/share/url';
-	import { loadShared, saveShared, readPricing, type PricingState } from '$lib/state/shared.svelte';
-	import { defaultPurchasing, estimateCost, PRICE_AS_OF } from '$lib/cost/pricing';
-	import { DEFAULT_GRID, type EmissionsMethod } from '$lib/energy/estimate';
+	import type { WorkloadSpec } from '#lib/sizing/types.js';
+	import InfoTip from '#lib/components/InfoTip.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import ExportButton from '#lib/components/ExportButton.svelte';
+	import type { SizingReport } from '#lib/report/markdown.js';
+	import { applyShared, readSharedState } from '#lib/share/url.js';
+	import { loadShared, saveShared, readPricing, type PricingState } from '#lib/state/shared.svelte.js';
+	import { defaultPurchasing, estimateCost, PRICE_AS_OF } from '#lib/cost/pricing.js';
+	import { DEFAULT_GRID, type EmissionsMethod } from '#lib/energy/estimate.js';
 	import { onMount } from 'svelte';
 
 	// shared region: one selector (in EnergyPanel) drives both energy CO2 and cost context

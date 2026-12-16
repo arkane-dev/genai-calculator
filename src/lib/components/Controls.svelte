@@ -9,8 +9,8 @@
 		MODELS,
 		WEIGHT_FORMATS,
 		WEIGHT_FORMATS_BY_ID
-	} from '$lib/profiler/data';
-	import type { Config, ModelSpec } from '$lib/profiler/types';
+	} from '#lib/profiler/data.js';
+	import type { Config, ModelSpec } from '#lib/profiler/types.js';
 	import InfoTip from './InfoTip.svelte';
 	import Segmented from './Segmented.svelte';
 	import Slider from './Slider.svelte';

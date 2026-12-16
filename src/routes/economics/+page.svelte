@@ -4,27 +4,27 @@
 	// with the full Modelling control panel, the forward model (computeProfile) gives its
 	// throughput, we cost that cluster and compare to a per-token API. Because it uses the
 	// Modelling `Config`, it shares every field with Modelling/Workload through the shared scenario.
-	import BreakevenChart from '$lib/components/BreakevenChart.svelte';
-	import Controls from '$lib/components/Controls.svelte';
-	import HowTo from '$lib/components/HowTo.svelte';
-	import InfoTip from '$lib/components/InfoTip.svelte';
-	import Segmented from '$lib/components/Segmented.svelte';
-	import Slider from '$lib/components/Slider.svelte';
-	import StatCard from '$lib/components/StatCard.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import SanityNotes from '$lib/components/SanityNotes.svelte';
-	import { computeProfile } from '$lib/profiler/calc';
+	import BreakevenChart from '#lib/components/BreakevenChart.svelte';
+	import Controls from '#lib/components/Controls.svelte';
+	import HowTo from '#lib/components/HowTo.svelte';
+	import InfoTip from '#lib/components/InfoTip.svelte';
+	import Segmented from '#lib/components/Segmented.svelte';
+	import Slider from '#lib/components/Slider.svelte';
+	import StatCard from '#lib/components/StatCard.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import SanityNotes from '#lib/components/SanityNotes.svelte';
+	import { computeProfile } from '#lib/profiler/calc.js';
 	import {
 		FABRICS_BY_ID,
 		GPUS_BY_ID,
 		MODELS,
 		MODELS_BY_ID,
 		WEIGHT_FORMATS_BY_ID
-	} from '$lib/profiler/data';
-	import type { Config } from '$lib/profiler/types';
-	import { configWarnings } from '$lib/profiler/sanity';
-	import { defaultPurchasing, estimateCost } from '$lib/cost/pricing';
-	import { breakeven } from '$lib/economics/breakeven';
+	} from '#lib/profiler/data.js';
+	import type { Config } from '#lib/profiler/types.js';
+	import { configWarnings } from '#lib/profiler/sanity.js';
+	import { defaultPurchasing, estimateCost } from '#lib/cost/pricing.js';
+	import { breakeven } from '#lib/economics/breakeven.js';
 	import {
 		apiPriceFor,
 		priceSourceFor,
@@ -33,16 +33,16 @@
 		DEFAULT_API_PERF,
 		PRICE_SNAPSHOT,
 		type ApiTier
-	} from '$lib/economics/apiPricing';
-	import { applyShared, readSharedState } from '$lib/share/url';
+	} from '#lib/economics/apiPricing.js';
+	import { applyShared, readSharedState } from '#lib/share/url.js';
 	import {
 		loadShared,
 		saveShared,
 		readPricing,
 		LocalModelFallback,
 		type PricingState
-	} from '$lib/state/shared.svelte';
-	import Toggle from '$lib/components/Toggle.svelte';
+	} from '#lib/state/shared.svelte.js';
+	import Toggle from '#lib/components/Toggle.svelte';
 	import { onMount, untrack } from 'svelte';
 
 	// Only token-priced text models make sense against a per-token API.

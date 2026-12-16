@@ -1,4 +1,4 @@
-import type { MemorySegment } from '$lib/profiler/types';
+import type { MemorySegment } from '#lib/profiler/types.js';
 
 // Training / fine-tuning sizing. Unlike inference (weights + KV), training holds
 // weights + gradients + optimizer states + activations, so the memory story is

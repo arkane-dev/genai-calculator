@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { COLORS } from '$lib/profiler/data';
-	import type { Profile } from '$lib/profiler/types';
+	import { COLORS } from '#lib/profiler/data.js';
+	import type { Profile } from '#lib/profiler/types.js';
 	import Pipe from './Pipe.svelte';
 
 	interface Props {

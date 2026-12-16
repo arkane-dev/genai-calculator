@@ -13,7 +13,7 @@ import {
 	nonExpertParams,
 	activeExpertParams,
 	computePeak
-} from '$lib/profiler/calc';
+} from '#lib/profiler/calc.js';
 import {
 	computeTraining,
 	MFU_TRAIN,
@@ -21,10 +21,10 @@ import {
 	QLORA_COMPUTE_TAX,
 	OPT_BYTES,
 	activeParamsOf
-} from '$lib/training/calc';
-import { MODELS_BY_ID, GPUS_BY_ID, WEIGHT_FORMATS_BY_ID } from '$lib/profiler/data';
-import type { Config, ModelSpec, GpuSpec, WeightFormat } from '$lib/profiler/types';
-import type { TrainConfig } from '$lib/training/types';
+} from '#lib/training/calc.js';
+import { MODELS_BY_ID, GPUS_BY_ID, WEIGHT_FORMATS_BY_ID } from '#lib/profiler/data.js';
+import type { Config, ModelSpec, GpuSpec, WeightFormat } from '#lib/profiler/types.js';
+import type { TrainConfig } from '#lib/training/types.js';
 
 export interface Step {
 	label: string;

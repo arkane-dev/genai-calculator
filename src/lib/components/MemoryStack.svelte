@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { fmtBytes } from '$lib/profiler/calc';
-	import type { MemorySegment } from '$lib/profiler/types';
+	import { fmtBytes } from '#lib/profiler/calc.js';
+	import type { MemorySegment } from '#lib/profiler/types.js';
 
 	interface Props {
 		segments: MemorySegment[];

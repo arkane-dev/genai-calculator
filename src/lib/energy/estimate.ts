@@ -28,7 +28,7 @@
 //     or all of their annual use with renewables; enter your provider's figure.
 // Both are legitimate; they answer different questions.
 
-import type { GpuSpec } from '$lib/profiler/types';
+import type { GpuSpec } from '#lib/profiler/types.js';
 
 export type EmissionsMethod = 'location' | 'market';
 

@@ -16,8 +16,6 @@ export default defineConfig({
 			adapter: adapter({ fallback: '404.html' }),
 			// Set BASE_PATH to serve under a subpath, e.g. "/tools/genai-calculator" on
 			// andrewrkane.com. Empty works for a root domain and for local dev.
-			// SvelteKit 3 dropped the built-in $lib. This keeps it, for Vite and TypeScript alike.
-			alias: { $lib: 'src/lib' },
 			paths: { base: (process.env.BASE_PATH ?? '') as '' | `/${string}` }
 		})
 	],

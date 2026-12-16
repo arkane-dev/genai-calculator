@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { reportToMarkdown, type SizingReport } from '$lib/report/markdown';
+	import { reportToMarkdown, type SizingReport } from '#lib/report/markdown.js';
 
 	interface Props {
 		// a function so the report is built from the latest derived state at click time

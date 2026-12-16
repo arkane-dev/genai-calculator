@@ -1,10 +1,10 @@
 <script lang="ts">
 	import '@cyberpunk-apps/neondeck/styles.css';
-	import '$lib/styles/calc.css';
+	import '#lib/styles/calc.css';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import { AppShell, Tag } from '@cyberpunk-apps/neondeck';
-	import { PRICE_AS_OF } from '$lib/cost/pricing';
+	import { PRICE_AS_OF } from '#lib/cost/pricing.js';
 
 	let { children } = $props();
 	// The deploy base: '' or '/tools/genai-calculator'.

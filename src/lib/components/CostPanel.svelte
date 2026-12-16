@@ -8,7 +8,7 @@
 		PRICING_NOTE,
 		PURCHASING_LABELS,
 		type Purchasing
-	} from '$lib/cost/pricing';
+	} from '#lib/cost/pricing.js';
 
 	// A rate produces cost-per-unit-of-work; a run produces a total for the job.
 	type CostMetric =

@@ -1,6 +1,6 @@
-import { computeProfile } from '$lib/profiler/calc';
-import { FABRICS_BY_ID, GPUS, GPUS_BY_ID, MODELS_BY_ID } from '$lib/profiler/data';
-import type { Config } from '$lib/profiler/types';
+import { computeProfile } from '#lib/profiler/calc.js';
+import { FABRICS_BY_ID, GPUS, GPUS_BY_ID, MODELS_BY_ID } from '#lib/profiler/data.js';
+import type { Config } from '#lib/profiler/types.js';
 import type { DisaggResult, PoolSizing, SizeResult, WorkloadSpec } from './types';
 
 // A given concurrency number means different provisioning depending on how it

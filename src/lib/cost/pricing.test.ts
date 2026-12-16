@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { estimateCost, marketRate, defaultPurchasing, DEFAULT_DISCOUNTS } from './pricing';
-import { GPUS } from '$lib/profiler/data';
+import { GPUS } from '#lib/profiler/data.js';
 
 describe('cloud-agnostic GPU pricing', () => {
 	it('bills per GPU at the market rate by default', () => {

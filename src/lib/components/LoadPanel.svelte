@@ -1,8 +1,8 @@
 <script lang="ts">
 	import InfoTip from './InfoTip.svelte';
 	import Toggle from './Toggle.svelte';
-	import { estimateLoad, SOURCES } from '$lib/load/estimate';
-	import { GPUS_BY_ID } from '$lib/profiler/data';
+	import { estimateLoad, SOURCES } from '#lib/load/estimate.js';
+	import { GPUS_BY_ID } from '#lib/profiler/data.js';
 
 	interface Props {
 		gpuId: string;

@@ -3,18 +3,18 @@
 	// rendered as LaTeX and tied to the shared cross-tab config. Finals come from the same
 	// calc the other tabs use (via chains.ts), so what you see here is exactly what they compute.
 	import { onMount } from 'svelte';
-	import Controls from '$lib/components/Controls.svelte';
-	import Segmented from '$lib/components/Segmented.svelte';
-	import HowTo from '$lib/components/HowTo.svelte';
-	import Latex from '$lib/components/Latex.svelte';
-	import Slider from '$lib/components/Slider.svelte';
-	import Toggle from '$lib/components/Toggle.svelte';
-	import { MODELS, MODELS_BY_ID } from '$lib/profiler/data';
-	import type { Config } from '$lib/profiler/types';
-	import type { TrainConfig, TrainMethod, Optimizer } from '$lib/training/types';
-	import { applyShared, readSharedState } from '$lib/share/url';
-	import { loadShared, saveShared } from '$lib/state/shared.svelte';
-	import { inferenceChain, trainingChain } from '$lib/math/chains';
+	import Controls from '#lib/components/Controls.svelte';
+	import Segmented from '#lib/components/Segmented.svelte';
+	import HowTo from '#lib/components/HowTo.svelte';
+	import Latex from '#lib/components/Latex.svelte';
+	import Slider from '#lib/components/Slider.svelte';
+	import Toggle from '#lib/components/Toggle.svelte';
+	import { MODELS, MODELS_BY_ID } from '#lib/profiler/data.js';
+	import type { Config } from '#lib/profiler/types.js';
+	import type { TrainConfig, TrainMethod, Optimizer } from '#lib/training/types.js';
+	import { applyShared, readSharedState } from '#lib/share/url.js';
+	import { loadShared, saveShared } from '#lib/state/shared.svelte.js';
+	import { inferenceChain, trainingChain } from '#lib/math/chains.js';
 
 	let config = $state<Config>({
 		modelId: 'llama31-70b',

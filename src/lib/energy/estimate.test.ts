@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { GPUS_BY_ID } from '$lib/profiler/data';
+import { GPUS_BY_ID } from '#lib/profiler/data.js';
 import { co2ForRun, co2PerMillionTokens, estimateEnergy } from './estimate';
 
 const h100 = GPUS_BY_ID.get('h100-sxm')!;

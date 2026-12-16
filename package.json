@@ -42,5 +42,9 @@
 		"@cyberpunk-apps/neondeck": "file:../sharable_assets/neondeck",
 		"@types/katex": "^0.16.8",
 		"katex": "^0.18.9"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
 	}
 }

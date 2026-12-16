@@ -1,4 +1,4 @@
-import type { Config } from '$lib/profiler/types';
+import type { Config } from '#lib/profiler/types.js';
 
 // Demand + SLOs for the inverse (sizing) problem: given a workload, find the
 // smallest cluster that meets it.

@@ -10,7 +10,7 @@
 // The scenario lives in this module, so it survives client-side navigation. It is also
 // mirrored to sessionStorage, so a reload keeps it for the rest of the browser session.
 
-import type { Purchasing } from '$lib/cost/pricing';
+import type { Purchasing } from '#lib/cost/pricing.js';
 
 const KEY = 'gwp.shared';
 

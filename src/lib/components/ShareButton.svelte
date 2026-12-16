@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { shareUrl } from '$lib/share/url';
+	import { shareUrl } from '#lib/share/url.js';
 
 	interface Props {
 		// the tab's config object to encode into the link

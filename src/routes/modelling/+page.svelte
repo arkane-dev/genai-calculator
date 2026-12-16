@@ -1,17 +1,17 @@
 <script lang="ts">
-	import ComputeDie from '$lib/components/ComputeDie.svelte';
-	import BatchCurve, { type BatchPoint } from '$lib/components/BatchCurve.svelte';
-	import Controls from '$lib/components/Controls.svelte';
-	import CostPanel from '$lib/components/CostPanel.svelte';
-	import EnergyPanel from '$lib/components/EnergyPanel.svelte';
-	import LoadPanel from '$lib/components/LoadPanel.svelte';
-	import HowTo from '$lib/components/HowTo.svelte';
-	import InfoTip from '$lib/components/InfoTip.svelte';
-	import MemoryStack from '$lib/components/MemoryStack.svelte';
-	import Topology from '$lib/components/Topology.svelte';
-	import Pipe from '$lib/components/Pipe.svelte';
-	import StatCard from '$lib/components/StatCard.svelte';
-	import { computeProfile, fmtBytes, fmtMs, fmtTps } from '$lib/profiler/calc';
+	import ComputeDie from '#lib/components/ComputeDie.svelte';
+	import BatchCurve, { type BatchPoint } from '#lib/components/BatchCurve.svelte';
+	import Controls from '#lib/components/Controls.svelte';
+	import CostPanel from '#lib/components/CostPanel.svelte';
+	import EnergyPanel from '#lib/components/EnergyPanel.svelte';
+	import LoadPanel from '#lib/components/LoadPanel.svelte';
+	import HowTo from '#lib/components/HowTo.svelte';
+	import InfoTip from '#lib/components/InfoTip.svelte';
+	import MemoryStack from '#lib/components/MemoryStack.svelte';
+	import Topology from '#lib/components/Topology.svelte';
+	import Pipe from '#lib/components/Pipe.svelte';
+	import StatCard from '#lib/components/StatCard.svelte';
+	import { computeProfile, fmtBytes, fmtMs, fmtTps } from '#lib/profiler/calc.js';
 	import {
 		COLORS,
 		FABRICS_BY_ID,
@@ -19,19 +19,19 @@
 		MODELS,
 		MODELS_BY_ID,
 		WEIGHT_FORMATS_BY_ID
-	} from '$lib/profiler/data';
-	import { configWarnings } from '$lib/profiler/sanity';
-	import SanityNotes from '$lib/components/SanityNotes.svelte';
-	import { parseModelUpload } from '$lib/profiler/upload';
-	import type { Config, ModelSpec } from '$lib/profiler/types';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import ExportButton from '$lib/components/ExportButton.svelte';
-	import CompareTable, { type CompareRow } from '$lib/components/CompareTable.svelte';
-	import type { SizingReport } from '$lib/report/markdown';
-	import { applyShared, readSharedState } from '$lib/share/url';
-	import { loadShared, saveShared, readPricing, type PricingState } from '$lib/state/shared.svelte';
-	import { defaultPurchasing, estimateCost, PRICE_AS_OF } from '$lib/cost/pricing';
-	import { DEFAULT_GRID, type EmissionsMethod } from '$lib/energy/estimate';
+	} from '#lib/profiler/data.js';
+	import { configWarnings } from '#lib/profiler/sanity.js';
+	import SanityNotes from '#lib/components/SanityNotes.svelte';
+	import { parseModelUpload } from '#lib/profiler/upload.js';
+	import type { Config, ModelSpec } from '#lib/profiler/types.js';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import ExportButton from '#lib/components/ExportButton.svelte';
+	import CompareTable, { type CompareRow } from '#lib/components/CompareTable.svelte';
+	import type { SizingReport } from '#lib/report/markdown.js';
+	import { applyShared, readSharedState } from '#lib/share/url.js';
+	import { loadShared, saveShared, readPricing, type PricingState } from '#lib/state/shared.svelte.js';
+	import { defaultPurchasing, estimateCost, PRICE_AS_OF } from '#lib/cost/pricing.js';
+	import { DEFAULT_GRID, type EmissionsMethod } from '#lib/energy/estimate.js';
 	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 

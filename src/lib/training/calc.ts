@@ -5,8 +5,8 @@ import {
 	MODELS_BY_ID,
 	NVLINK_ALLREDUCE_EFF,
 	WEIGHT_FORMATS_BY_ID
-} from '$lib/profiler/data';
-import type { ModelSpec } from '$lib/profiler/types';
+} from '#lib/profiler/data.js';
+import type { ModelSpec } from '#lib/profiler/types.js';
 import type { Optimizer, TrainConfig, TrainProfile } from './types';
 
 const GiB = 1024 ** 3;

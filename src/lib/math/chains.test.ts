@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { inferenceChain, trainingChain } from './chains';
-import { computeProfile } from '$lib/profiler/calc';
-import { computeTraining } from '$lib/training/calc';
-import type { Config } from '$lib/profiler/types';
-import type { TrainConfig } from '$lib/training/types';
+import { computeProfile } from '#lib/profiler/calc.js';
+import { computeTraining } from '#lib/training/calc.js';
+import type { Config } from '#lib/profiler/types.js';
+import type { TrainConfig } from '#lib/training/types.js';
 
 const cfg: Config = {
 	modelId: 'llama31-70b',

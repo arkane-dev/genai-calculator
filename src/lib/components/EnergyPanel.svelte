@@ -1,6 +1,6 @@
 <script lang="ts">
 	import InfoTip from './InfoTip.svelte';
-	import { GPUS_BY_ID } from '$lib/profiler/data';
+	import { GPUS_BY_ID } from '#lib/profiler/data.js';
 	import Segmented from './Segmented.svelte';
 	import {
 		co2ForRun,
@@ -13,7 +13,7 @@
 		DEFAULT_RENEWABLE_MATCH,
 		PUE_PRESETS,
 		type EmissionsMethod
-	} from '$lib/energy/estimate';
+	} from '#lib/energy/estimate.js';
 
 	// mirrors the CostPanel metric shape
 	type EnergyMetric =
