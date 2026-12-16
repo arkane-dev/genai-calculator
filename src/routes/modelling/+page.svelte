@@ -32,7 +32,7 @@
 	import { loadShared, saveShared, readPricing, type PricingState } from '$lib/state/shared.svelte';
 	import { defaultPurchasing, estimateCost, PRICE_AS_OF } from '$lib/cost/pricing';
 	import { DEFAULT_GRID, type EmissionsMethod } from '$lib/energy/estimate';
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 
 	// shared region: one selector (in EnergyPanel) drives both energy CO2 and cost context
@@ -550,7 +550,7 @@
 
 			<p class="space-top">
 				Want the opposite — you know your users and speed goals and want to know how many GPUs to
-				buy? Use the <a href="{base}/">Workload</a> tab.
+				buy? Use the <a href={resolve('/')}>Workload</a> tab.
 			</p>
 		</HowTo>
 

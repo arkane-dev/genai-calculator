@@ -26,7 +26,7 @@
 	import { parseModelUpload } from '$lib/profiler/upload';
 	import type { ModelSpec } from '$lib/profiler/types';
 	import { sizeDisaggregated, solveWorkload } from '$lib/sizing/solve';
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import type { WorkloadSpec } from '$lib/sizing/types';
 	import InfoTip from '$lib/components/InfoTip.svelte';
 	import ShareButton from '$lib/components/ShareButton.svelte';
@@ -456,7 +456,7 @@
 		<HowTo>
 			<p>
 				This tab answers "<strong>how much hardware do I need to buy?</strong>". It is the reverse
-				of the <a href="{base}/">Modelling</a> tab. There you pick the hardware and see how it runs.
+				of the <a href={resolve('/')}>Modelling</a> tab. There you pick the hardware and see how it runs.
 				Here you say how busy your service will be and the promises you want to keep, and the app
 				finds the <strong>smallest cluster of GPUs</strong> that can do it. Every box has an
 				<span class="accent">i</span> button — tap it to learn what that box means.

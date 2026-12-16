@@ -33,7 +33,7 @@
 	import { DEFAULT_GRID, type EmissionsMethod } from '$lib/energy/estimate';
 	import { applyShared, readSharedState } from '$lib/share/url';
 	import { loadShared, saveShared, LocalModelFallback } from '$lib/state/shared.svelte';
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 
 	let cfg = $state<TrainConfig>({
@@ -293,7 +293,7 @@
 			<p class="space-top">
 				Numbers are first-order estimates, not a benchmark. v1 covers transformer language and
 				visual-AR models; diffusion and JEPA training will follow. To size <em>serving</em> instead,
-				use the <a href="{base}/modelling">Modelling</a> or <a href="{base}/">Workload</a> tabs.
+				use the <a href={resolve('/modelling')}>Modelling</a> or <a href={resolve('/')}>Workload</a> tabs.
 			</p>
 		</HowTo>
 

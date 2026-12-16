@@ -1,12 +1,14 @@
 <script lang="ts">
 	import '@cyberpunk-apps/neondeck/styles.css';
 	import '$lib/styles/calc.css';
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import { AppShell, Tag } from '@cyberpunk-apps/neondeck';
 	import { PRICE_AS_OF } from '$lib/cost/pricing';
 
 	let { children } = $props();
+	// The deploy base: '' or '/tools/genai-calculator'.
+	const base = resolve('/').replace(/\/$/, '');
 	// path relative to the deploy base (base may be '' or '/tools/genai-calculator')
 	const rel = $derived(page.url.pathname.slice(base.length).replace(/\/$/, '') || '/');
 	const tabs = [

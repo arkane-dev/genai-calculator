@@ -16,7 +16,6 @@ const GB = 1e9;
 // Training realizes a lower model-flop utilization than inference prefill:
 // pipeline bubbles, optimizer/comm overhead, and recompute all eat into it.
 export const MFU_TRAIN = 0.45;
-const ACT_ELEM = 2; // activations are bf16
 export const GRAD_BYTES = 2; // gradients kept in bf16 (the classic 16 B/param figure)
 const MASTER_BYTES = 4; // fp32 master copy of trainable weights
 export const TRAIN_WEIGHT_BYTES = 2; // trainable weights in bf16 (adapters, or full weights)
